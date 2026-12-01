@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T14:42:00Z",
+  "title": "Design System: Pixload",
+  "extensions": {
+    "colorMeta": {
+      "ultraviolet-primary": {
+        "role": "primary",
+        "displayName": "Ultraviolet Primary",
+        "canonical": "#9D6CFF",
+        "tonalRamp": [
+          "oklch(22% 0.09 289)",
+          "oklch(32% 0.14 289)",
+          "oklch(43% 0.18 289)",
+          "oklch(54% 0.21 289)",
+          "oklch(63% 0.21 289)",
+          "oklch(74% 0.16 289)",
+          "oklch(85% 0.10 289)",
+          "oklch(94% 0.04 289)"
+        ]
+      },
+      "ultraviolet-hover": {
+        "role": "primary",
+        "displayName": "Ultraviolet Hover",
+        "canonical": "#AE85FF",
+        "tonalRamp": [
+          "oklch(24% 0.08 290)",
+          "oklch(34% 0.12 290)",
+          "oklch(46% 0.16 290)",
+          "oklch(58% 0.18 290)",
+          "oklch(69% 0.18 290)",
+          "oklch(78% 0.14 290)",
+          "oklch(87% 0.08 290)",
+          "oklch(95% 0.03 290)"
+        ]
+      },
+      "ultraviolet-ink": {
+        "role": "neutral",
+        "displayName": "Ultraviolet Ink",
+        "canonical": "#0D0A14",
+        "tonalRamp": [
+          "oklch(15% 0.025 292)",
+          "oklch(24% 0.025 292)",
+          "oklch(36% 0.022 292)",
+          "oklch(48% 0.020 292)",
+          "oklch(60% 0.018 292)",
+          "oklch(72% 0.014 292)",
+          "oklch(84% 0.010 292)",
+          "oklch(94% 0.006 292)"
+        ]
+      },
+      "electric-lilac": {
+        "role": "secondary",
+        "displayName": "Electric Lilac",
+        "canonical": "#D8B4FE",
+        "tonalRamp": [
+          "oklch(22% 0.07 298)",
+          "oklch(33% 0.10 298)",
+          "oklch(45% 0.13 298)",
+          "oklch(57% 0.14 298)",
+          "oklch(69% 0.13 298)",
+          "oklch(80% 0.11 298)",
+          "oklch(89% 0.07 298)",
+          "oklch(96% 0.03 298)"
+        ]
+      },
+      "emerald-complete": {
+        "role": "secondary",
+        "displayName": "Emerald Complete",
+        "canonical": "#22C55E",
+        "tonalRamp": [
+          "oklch(22% 0.07 148)",
+          "oklch(34% 0.11 148)",
+          "oklch(47% 0.15 148)",
+          "oklch(60% 0.18 148)",
+          "oklch(72% 0.18 148)",
+          "oklch(81% 0.14 148)",
+          "oklch(89% 0.09 148)",
+          "oklch(95% 0.04 148)"
+        ]
+      },
+      "coral-error": {
+        "role": "secondary",
+        "displayName": "Coral Error",
+        "canonical": "#F43F5E",
+        "tonalRamp": [
+          "oklch(22% 0.09 15)",
+          "oklch(33% 0.14 15)",
+          "oklch(45% 0.18 15)",
+          "oklch(56% 0.21 15)",
+          "oklch(64% 0.21 15)",
+          "oklch(75% 0.15 15)",
+          "oklch(86% 0.09 15)",
+          "oklch(95% 0.03 15)"
+        ]
+      },
+      "plum-black-ground": {
+        "role": "neutral",
+        "displayName": "Plum-Black Ground",
+        "canonical": "#0D0A14",
+        "tonalRamp": [
+          "oklch(15% 0.025 292)",
+          "oklch(24% 0.025 292)",
+          "oklch(36% 0.022 292)",
+          "oklch(48% 0.020 292)",
+          "oklch(60% 0.018 292)",
+          "oklch(72% 0.014 292)",
+          "oklch(84% 0.010 292)",
+          "oklch(94% 0.006 292)"
+        ]
+      },
+      "violet-obsidian-shell": {
+        "role": "neutral",
+        "displayName": "Violet-Obsidian Shell",
+        "canonical": "#161124",
+        "tonalRamp": [
+          "oklch(18% 0.040 292)",
+          "oklch(28% 0.042 292)",
+          "oklch(39% 0.038 292)",
+          "oklch(50% 0.034 292)",
+          "oklch(62% 0.028 292)",
+          "oklch(74% 0.022 292)",
+          "oklch(85% 0.014 292)",
+          "oklch(94% 0.007 292)"
+        ]
+      },
+      "elevated-violet": {
+        "role": "neutral",
+        "displayName": "Elevated Violet",
+        "canonical": "#201933",
+        "tonalRamp": [
+          "oklch(22% 0.052 291)",
+          "oklch(32% 0.052 291)",
+          "oklch(43% 0.048 291)",
+          "oklch(54% 0.042 291)",
+          "oklch(66% 0.034 291)",
+          "oklch(77% 0.025 291)",
+          "oklch(87% 0.016 291)",
+          "oklch(95% 0.008 291)"
+        ]
+      },
+      "darkroom-stage-black": {
+        "role": "neutral",
+        "displayName": "Darkroom Stage Black",
+        "canonical": "#0A0710",
+        "tonalRamp": [
+          "oklch(13% 0.022 292)",
+          "oklch(23% 0.022 292)",
+          "oklch(35% 0.020 292)",
+          "oklch(47% 0.018 292)",
+          "oklch(59% 0.015 292)",
+          "oklch(71% 0.012 292)",
+          "oklch(83% 0.008 292)",
+          "oklch(94% 0.004 292)"
+        ]
+      },
+      "liquid-glass-surface": {
+        "role": "neutral",
+        "displayName": "Liquid Glass Surface",
+        "canonical": "rgba(34, 24, 58, 0.56)",
+        "tonalRamp": [
+          "oklch(23% 0.070 291)",
+          "oklch(33% 0.070 291)",
+          "oklch(44% 0.062 291)",
+          "oklch(55% 0.052 291)",
+          "oklch(66% 0.042 291)",
+          "oklch(77% 0.030 291)",
+          "oklch(87% 0.018 291)",
+          "oklch(95% 0.008 291)"
+        ]
+      },
+      "phosphor-white": {
+        "role": "neutral",
+        "displayName": "Phosphor White",
+        "canonical": "#F4F1FF",
+        "tonalRamp": [
+          "oklch(17% 0.025 292)",
+          "oklch(28% 0.028 292)",
+          "oklch(40% 0.030 292)",
+          "oklch(53% 0.030 292)",
+          "oklch(66% 0.028 292)",
+          "oklch(78% 0.025 292)",
+          "oklch(89% 0.022 292)",
+          "oklch(96% 0.018 292)"
+        ]
+      },
+      "soft-lavender": {
+        "role": "neutral",
+        "displayName": "Soft Lavender",
+        "canonical": "#C8BCE8",
+        "tonalRamp": [
+          "oklch(19% 0.042 291)",
+          "oklch(30% 0.050 291)",
+          "oklch(42% 0.056 291)",
+          "oklch(55% 0.058 291)",
+          "oklch(68% 0.056 291)",
+          "oklch(80% 0.052 291)",
+          "oklch(89% 0.035 291)",
+          "oklch(95% 0.016 291)"
+        ]
+      },
+      "muted-lavender": {
+        "role": "neutral",
+        "displayName": "Muted Lavender",
+        "canonical": "#9C8EC4",
+        "tonalRamp": [
+          "oklch(19% 0.045 290)",
+          "oklch(30% 0.058 290)",
+          "oklch(42% 0.068 290)",
+          "oklch(54% 0.072 290)",
+          "oklch(66% 0.070 290)",
+          "oklch(77% 0.058 290)",
+          "oklch(87% 0.036 290)",
+          "oklch(95% 0.015 290)"
+        ]
+      },
+      "border-subtle": {
+        "role": "neutral",
+        "displayName": "Subtle Ultraviolet Border",
+        "canonical": "rgba(157, 108, 255, 0.24)",
+        "tonalRamp": [
+          "oklch(22% 0.08 289)",
+          "oklch(32% 0.12 289)",
+          "oklch(43% 0.16 289)",
+          "oklch(54% 0.19 289)",
+          "oklch(63% 0.20 289)",
+          "oklch(74% 0.15 289)",
+          "oklch(85% 0.09 289)",
+          "oklch(94% 0.04 289)"
+        ]
+      },
+      "border-strong": {
+        "role": "neutral",
+        "displayName": "Strong Lavender Border",
+        "canonical": "rgba(196, 174, 255, 0.42)",
+        "tonalRamp": [
+          "oklch(22% 0.07 290)",
+          "oklch(33% 0.10 290)",
+          "oklch(45% 0.12 290)",
+          "oklch(57% 0.14 290)",
+          "oklch(68% 0.14 290)",
+          "oklch(78% 0.12 290)",
+          "oklch(88% 0.08 290)",
+          "oklch(95% 0.03 290)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline (Barlow Bold)",
+        "purpose": "Uploader card filename/header and top-rail brand lockup."
+      },
+      "title": {
+        "displayName": "Section Title (Barlow)",
+        "purpose": "Inspector rail section headings and empty dropzone prompt."
+      },
+      "body": {
+        "displayName": "Body (Barlow Regular)",
+        "purpose": "Helper instructions, status sub-copy, and error banner messages."
+      },
+      "label": {
+        "displayName": "Label (Barlow SemiBold)",
+        "purpose": "Buttons, status pills, media badges, segmented toggles, and row labels."
+      },
+      "mono": {
+        "displayName": "Telemetry Mono (JetBrains Mono Tabular)",
+        "purpose": "Live percentage readout, X/100 cell count, coordinates, and hook log stream."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-card",
+        "value": "0 24px 60px rgba(4, 2, 10, 0.62)",
+        "purpose": "Outer drop-shadow filter on .uploader-card-wrap separating LiquidGlassCard from the ground."
+      },
+      {
+        "name": "liquid-glass-card",
+        "value": "0 28px 60px rgba(4, 2, 10, 0.55), inset 0 1px 0 rgba(196, 174, 255, 0.25)",
+        "purpose": "Combined ambient shadow and top specular edge passed to LiquidGlassCard."
+      },
+      {
+        "name": "stage-drag-ring",
+        "value": "0 0 0 3px rgba(157, 108, 255, 0.35)",
+        "purpose": "Active drag-and-drop highlight ring around .stage-frame[data-dragging='true']."
+      },
+      {
+        "name": "cell-hollow-seam",
+        "value": "inset 0 0 0 1px rgba(157, 108, 255, 0.22)",
+        "purpose": "Unfilled cell outline inside the 10x10 hollow grid."
+      },
+      {
+        "name": "cell-filled-seam",
+        "value": "inset 0 0 0 1px rgba(13, 10, 20, 0.24)",
+        "purpose": "Optional subtle darkroom seam on revealed cells when Visible Seams is enabled."
+      },
+      {
+        "name": "cell-active-cursor",
+        "value": "inset 0 0 0 2px #E9D5FF",
+        "purpose": "High-contrast 2px cursor highlighting the current frontier cell being filled."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary optical snap easing for square reveals and stage frame focus."
+      },
+      {
+        "name": "square-snap",
+        "value": "squareSnap 180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Keyframed reveal animation (opacity 0.25->1, scale 0.84->1) when a 1% tile fills."
+      },
+      {
+        "name": "stage-frame-transition",
+        "value": "border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Smooth drag-over border and ring engagement on the 1:1 preview stage."
+      },
+      {
+        "name": "square-cell-transition",
+        "value": "transform 150ms cubic-bezier(0.16, 1, 0.3, 1), opacity 140ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Micro-transition on matrix cell state changes."
+      },
+      {
+        "name": "button-transition",
+        "value": "background-color 140ms ease, border-color 140ms ease, transform 120ms ease",
+        "purpose": "Crisp hover and 1px press tactile response across studio buttons."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet-stack",
+        "value": "980px"
+      },
+      {
+        "name": "mobile-rail",
+        "value": "640px"
+      },
+      {
+        "name": "mobile-controls",
+        "value": "540px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Upload Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary ultraviolet CTA used to initiate or re-run the 100-square upload reveal.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"17 8 12 3 7 8\"/><line x1=\"12\" y1=\"3\" x2=\"12\" y2=\"15\"/></svg><span>Upload</span></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.68rem 1.15rem; border-radius: 10px; font-family: 'Barlow', system-ui, sans-serif; font-size: 0.94rem; font-weight: 600; cursor: pointer; border: 1px solid var(--border-strong, rgba(196, 174, 255, 0.42)); background: rgba(22, 17, 36, 0.85); color: var(--text-primary, #F4F1FF); transition: background-color 140ms ease, border-color 140ms ease, transform 120ms ease; } .ds-btn-primary { background: var(--accent-uv, #9D6CFF); color: var(--accent-uv-ink, #0D0A14); border-color: var(--accent-uv, #9D6CFF); } .ds-btn-primary:hover:not(:disabled) { background: var(--accent-uv-hover, #AE85FF); border-color: var(--accent-uv-hover, #AE85FF); } .ds-btn-primary:active:not(:disabled) { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent-uv, #9D6CFF); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Action Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Obsidian secondary control used for file selection, Reset, and synthetic sample triggers.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/></svg><span>Reset</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.68rem 1.15rem; border-radius: 10px; font-family: 'Barlow', system-ui, sans-serif; font-size: 0.94rem; font-weight: 600; cursor: pointer; border: 1px solid var(--border-strong, rgba(196, 174, 255, 0.42)); background: rgba(22, 17, 36, 0.85); color: var(--text-primary, #F4F1FF); transition: background-color 140ms ease, border-color 140ms ease, transform 120ms ease; } .ds-btn-secondary:hover:not(:disabled) { background: var(--bg-elevated, #201933); border-color: var(--accent-uv, #9D6CFF); } .ds-btn-secondary:active:not(:disabled) { transform: translateY(1px); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent-uv, #9D6CFF); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Cancel Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Destructive abort button rendered in place of Upload while squares are actively filling.",
+      "html": "<button type=\"button\" class=\"ds-btn-danger\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"/><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"/></svg><span>Cancel (42%)</span></button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.68rem 1.15rem; border-radius: 10px; font-family: 'Barlow', system-ui, sans-serif; font-size: 0.94rem; font-weight: 600; cursor: pointer; border: 1px solid rgba(244, 63, 94, 0.45); background: rgba(22, 17, 36, 0.85); color: #FDA4AF; transition: background-color 140ms ease, border-color 140ms ease, transform 120ms ease; } .ds-btn-danger:hover:not(:disabled) { background: rgba(244, 63, 94, 0.16); border-color: var(--status-error, #F43F5E); } .ds-btn-danger:active:not(:disabled) { transform: translateY(1px); } .ds-btn-danger:focus-visible { outline: 2px solid var(--accent-uv, #9D6CFF); outline-offset: 2px; }"
+    },
+    {
+      "name": "Segmented Option Control",
+      "kind": "chip",
+      "refersTo": "segmented-active",
+      "description": "Compact studio option selector used in the inspector rail for Frame Fit, Grid Seams, and Upload Pace.",
+      "html": "<div class=\"ds-segmented\" role=\"group\" aria-label=\"Frame Fit\"><button type=\"button\" aria-pressed=\"true\">Contain</button><button type=\"button\" aria-pressed=\"false\">Cover</button></div>",
+      "css": ".ds-segmented { display: inline-flex; padding: 2px; border-radius: 8px; background: var(--bg-ground, #0D0A14); border: 1px solid var(--border-subtle, rgba(157, 108, 255, 0.24)); font-family: 'Barlow', system-ui, sans-serif; } .ds-segmented button { background: transparent; border: none; color: var(--text-secondary, #C8BCE8); font-family: inherit; font-size: 0.8rem; font-weight: 600; padding: 0.35rem 0.65rem; border-radius: 6px; cursor: pointer; } .ds-segmented button[aria-pressed='true'] { background: var(--accent-uv, #9D6CFF); color: var(--accent-uv-ink, #0D0A14); } .ds-segmented button:focus-visible { outline: 2px solid var(--accent-uv, #9D6CFF); outline-offset: 2px; }"
+    },
+    {
+      "name": "Status Telemetry Pill",
+      "kind": "chip",
+      "refersTo": "status-pill",
+      "description": "Header status pill displaying lifecycle state across idle, uploading, complete, and error.",
+      "html": "<div class=\"ds-status-row\"><span class=\"ds-status-pill\">Filling Hollow Frame</span><span class=\"ds-status-pill\" data-state=\"complete\">100/100 Complete</span></div>",
+      "css": ".ds-status-row { display: inline-flex; gap: 0.5rem; flex-wrap: wrap; } .ds-status-pill { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.3rem 0.7rem; border-radius: 999px; background: rgba(157, 108, 255, 0.14); border: 1px solid var(--border-subtle, rgba(157, 108, 255, 0.24)); color: var(--text-primary, #F4F1FF); font-family: 'Barlow', system-ui, sans-serif; font-size: 0.85rem; font-weight: 600; } .ds-status-pill[data-state='complete'] { background: rgba(34, 197, 94, 0.14); border-color: rgba(34, 197, 94, 0.45); color: #86EFAC; } .ds-status-pill[data-state='error'] { background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.45); color: #FDA4AF; }"
+    },
+    {
+      "name": "Liquid Glass Uploader Card",
+      "kind": "card",
+      "refersTo": "card-glass",
+      "description": "Translucent LiquidGlassCard framing the filename header, tabular percentage badge, and 1:1 stage.",
+      "html": "<div class=\"ds-glass-card\"><div class=\"ds-glass-header\"><div><div class=\"ds-glass-title\">frame-00.png</div><span class=\"ds-media-pill\">Image · 640×640</span></div><div class=\"ds-counter\"><span class=\"ds-counter-pct\">42%</span><span class=\"ds-counter-cells\">42/100</span></div></div></div>",
+      "css": ".ds-glass-card { padding: 1.75rem; border-radius: 1.25rem; background: rgba(34, 24, 58, 0.56); backdrop-filter: blur(14px) brightness(1.08); -webkit-backdrop-filter: blur(14px) brightness(1.08); box-shadow: 0 28px 60px rgba(4, 2, 10, 0.55), inset 0 1px 0 rgba(196, 174, 255, 0.25); color: var(--text-primary, #F4F1FF); font-family: 'Barlow', system-ui, sans-serif; } .ds-glass-header { display: flex; align-items: center; justify-content: space-between; gap: 0.85rem; } .ds-glass-title { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 0.3rem; } .ds-media-pill { display: inline-flex; align-items: center; padding: 0.16rem 0.5rem; border-radius: 5px; background: rgba(157, 108, 255, 0.16); border: 1px solid var(--border-subtle, rgba(157, 108, 255, 0.24)); color: var(--accent-lilac, #D8B4FE); font-size: 0.75rem; font-weight: 600; } .ds-counter { display: flex; align-items: baseline; gap: 0.45rem; padding: 0.35rem 0.7rem; border-radius: 8px; background: rgba(10, 7, 16, 0.76); border: 1px solid var(--border-subtle, rgba(157, 108, 255, 0.24)); font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; } .ds-counter-pct { font-size: 1.38rem; font-weight: 700; color: var(--accent-uv, #9D6CFF); line-height: 1; } .ds-counter-cells { font-size: 0.8rem; color: var(--text-secondary, #C8BCE8); }"
+    },
+    {
+      "name": "Inspector Telemetry Rail",
+      "kind": "card",
+      "refersTo": "panel-inspector",
+      "description": "Violet-obsidian side rail housing key-value optical matrix metrics and the recessed hook event log.",
+      "html": "<aside class=\"ds-inspector\"><h2 class=\"ds-inspector-h2\">10×10 Optical Matrix</h2><div class=\"ds-telemetry-row\"><span>Fill Order</span><span class=\"ds-mono\">Horizontal (L → R)</span></div><div class=\"ds-telemetry-row\"><span>Filled Cells</span><span class=\"ds-mono\">42 / 100</span></div><div class=\"ds-hook-log ds-mono\"><span class=\"ds-hook-time\">14:32:08</span><span class=\"ds-hook-msg\">Filled 42 / 100 squares (42%)</span></div></aside>",
+      "css": ".ds-inspector { background: var(--bg-shell, #161124); border: 1px solid var(--border-subtle, rgba(157, 108, 255, 0.24)); border-radius: 18px; padding: 1.35rem 1.5rem; display: flex; flex-direction: column; gap: 0.75rem; color: var(--text-primary, #F4F1FF); font-family: 'Barlow', system-ui, sans-serif; } .ds-inspector-h2 { margin: 0; font-size: 1.05rem; font-weight: 700; } .ds-telemetry-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.65rem 0; border-bottom: 1px solid rgba(157, 108, 255, 0.14); font-size: 0.88rem; } .ds-telemetry-row span:first-child { color: var(--text-secondary, #C8BCE8); } .ds-telemetry-row span:last-child { color: var(--text-primary, #F4F1FF); font-weight: 600; } .ds-mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; } .ds-hook-log { background: var(--bg-stage, #0A0710); border: 1px solid var(--border-subtle, rgba(157, 108, 255, 0.24)); border-radius: 10px; padding: 0.75rem; display: flex; gap: 0.55rem; font-size: 0.78rem; line-height: 1.4; } .ds-hook-time { color: var(--text-muted, #9C8EC4); } .ds-hook-msg { color: var(--text-primary, #F4F1FF); }"
+    },
+    {
+      "name": "10x10 Hollow Square Grid Stage",
+      "kind": "custom",
+      "refersTo": "stage-frame",
+      "description": "Signature 1:1 optical reveal grid mapping 1% upload progress to each unrounded cell over a darkroom backdrop.",
+      "html": "<div class=\"ds-stage\"><div class=\"ds-grid\"><div class=\"ds-cell ds-cell-filled\"></div><div class=\"ds-cell ds-cell-filled\"></div><div class=\"ds-cell ds-cell-active\"></div><div class=\"ds-cell\"></div><div class=\"ds-cell\"></div></div></div>",
+      "css": ".ds-stage { position: relative; width: 220px; aspect-ratio: 1 / 1; background: var(--bg-stage, #0A0710); border-radius: 14px; border: 1px solid var(--border-strong, rgba(196, 174, 255, 0.42)); overflow: hidden; } .ds-grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(5, 1fr); grid-template-rows: repeat(5, 1fr); } .ds-cell { box-shadow: inset 0 0 0 1px rgba(157, 108, 255, 0.22); } .ds-cell-filled { background: linear-gradient(135deg, #9D6CFF, #D8B4FE); box-shadow: inset 0 0 0 1px rgba(13, 10, 20, 0.24); } .ds-cell-active { box-shadow: inset 0 0 0 2px #E9D5FF; background-color: rgba(157, 108, 255, 0.24); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Ultraviolet Darkroom Studio",
+    "overview": "Pixload treats media upload as a calibrated optical darkroom reveal rather than a generic SaaS dropzone. Deep plum-black grounds and recessed stage wells anchor colorful photography and video frames, while a translucent `LiquidGlassCard` refracts subtle ambient ultraviolet glow behind the primary upload stage.\n\nEvery visual surface is engineered for high-legibility operational telemetry: tabular monospace coordinates track cell-by-cell progress (`1 square = 1%`) across a crisp 10×10 hollow-to-color matrix, leaving decorative chrome and detached progress bars behind.",
+    "keyCharacteristics": [
+      "Dark-purple optical palette anchored on plum-black grounds, violet-obsidian shells, and high-contrast ultraviolet accents.",
+      "Barlow grotesk UI typography paired with tabular JetBrains Mono readouts (`tabular-nums`) for live coordinates and byte telemetry.",
+      "Translucent `LiquidGlassCard` stage container (`14px` blur, `1.08` brightness) paired with flat, sharp-bordered darkroom inspector panels.",
+      "Strict 1:1 optical mapping where upload progress reveals the asset itself across 100 discrete square cells."
+    ],
+    "rules": [
+      {
+        "name": "The Optical Contrast Rule",
+        "body": "Keep the `1:1` media stage (`--bg-stage`) darker than both the viewport ground and the glass card so user photography and Sobel-traced contours remain isolated from surrounding chrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Status Purity Rule",
+        "body": "Never use emerald or coral outside `complete` and `error`/destructive-cancel states; ultraviolet carries all neutral active telemetry.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Telemetry Rule",
+        "body": "Every changing numeric readout (percentages, `X/100` cell counts, row/column coordinates, pixel dimensions, file sizes, timestamps) must use `.mono-tabular` so numbers never shift horizontally mid-upload.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Viewport Calibration Rule",
+        "body": "Keep the primary `1:1` stage (`max-width: 480px`) and its primary action bar compact enough to sit cleanly beside the inspector rail on standard desktop viewports without vertical scrolling.",
+        "section": "layout"
+      },
+      {
+        "name": "The One-Glass Hero Rule",
+        "body": "Reserve `LiquidGlassCard` (`blur(14px)`, `brightness(1.08)`) exclusively for the primary upload stage container; never layer a second glass card inside the inspector rail or header.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Unrounded Cell Rule",
+        "body": "Individual matrix cells inside `.squares-grid` never take a `border-radius`; crisp right angles ensure adjacent revealed tiles stitch back into a seamless photograph or video frame.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do map every `1%` of upload progress to exactly one square cell in the `10×10` grid, revealing cells strictly left-to-right, row-by-row.",
+      "Do apply `.mono-tabular` (`JetBrains Mono` + `tabular-nums`) to every live counter, coordinate, dimension, byte size, and timestamp.",
+      "Do keep `LiquidGlassCard` exclusively on the primary upload stage while keeping the header rail and inspector rail flat `#161124` shells.",
+      "Do respect `prefers-reduced-motion: reduce` by disabling `.square-cell`, `.btn`, and `.stage-frame` animations and transitions."
+    ],
+    "donts": [
+      "Don't add a detached linear progress bar or spinner ring—the `10×10` hollow-to-color grid is the progress indicator.",
+      "Don't round the corners of individual `.square-cell` tiles inside `.squares-grid`.",
+      "Don't introduce light-mode surfaces or non-ultraviolet decorative accents; emerald (`#22C55E`) and coral (`#F43F5E`) are strictly for `complete` and `error`/cancel states.",
+      "Don't hardcode inline one-off button sizes or divider overrides when adding new controls—use the documented `.btn` and `.telemetry-row` tokens."
+    ]
+  }
+}
