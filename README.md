@@ -2,6 +2,14 @@
 
 A React + TypeScript media uploader built inside [`react-liquid-glass-card`](https://github.com/kevinschmidt777/react-liquid-glass-card) where upload progress literally assembles the uploaded asset across **100 discrete `1×1` squares** (`1` square = `1%`), filling horizontally left-to-right, row-by-row.
 
+## Preview
+
+| 1. Empty Stage | 2. Hollow Edge Contour (`0%`) |
+| :---: | :---: |
+| ![Empty Stage](docs/01-empty-stage.png) | ![Hollow Ready Preview](docs/02-hollow-ready-preview.png) |
+| **3. Mid-Upload (`37/100` Squares)** | **4. Complete (`100/100`)** |
+| ![Mid-Upload Optical Grid](docs/03-hollow-mid-upload.png) | ![Upload Complete](docs/04-photo-complete.png) |
+
 ## Features
 
 - **100-Square Horizontal Fill (`10 × 10`)**: Each `1%` increment snaps the next `1×1` square into full color from top-left to bottom-right.
